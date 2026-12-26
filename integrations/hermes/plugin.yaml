@@ -1,0 +1,12 @@
+name: cortex
+version: 1.0.0
+description: "Gives Hermes your Cortex memory: core notes in every session, recall before each reply, and new memories you review in the Cortex Mac app."
+author: Louis Henrich
+license: MIT
+homepage: https://github.com/leesummerdesigns/cortex
+requires_hermes: ">=1.1.0"
+provides_tools:
+  - cortex_read_note
+  - cortex_recall
+  - cortex_remember
+  - cortex_switch_persona

@@ -45,6 +45,7 @@ Open **Connect** in the sidebar.
 | **Claude Code** | Click **Connect**. Optionally turn on the session hook so every session starts with your core memory. |
 | **Cursor** | Click **Connect**. |
 | **Codex** (OpenAI's coding agent: app, CLI, IDE) | Click **Connect**, then start a new Codex session. |
+| **Hermes Agent** | Run `hermes plugins install leesummerdesigns/cortex/integrations/hermes --enable`. [Details](integrations/hermes) |
 | **Other MCP apps** (Windsurf, VS Code, Zed, …) | Click **Copy config** and paste it into the app's MCP settings. |
 | **claude.ai (web, iPhone, Android)** | Turn on the **Bridge**, then add the shown address in claude.ai under **Settings → Connectors → Add custom connector**. Approve the device with the pairing code shown in Cortex. |
 | **ChatGPT (web, phone, desktop)** | Turn on the **Bridge**. In ChatGPT: **Settings → Apps → Advanced settings → Developer mode** (Plus, Pro or Business), then **Create app** with the shown address and OAuth. Approve with the pairing code, then pick Cortex in a chat via **+ → Developer mode**. |
